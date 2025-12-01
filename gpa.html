@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GPA Calculator - EduPro Suite</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/dark.css">
+</head>
+<body>
+
+   
+<!-- White Modern Navbar -->
+<nav class="navbar">
+  <div class="nav-container">
+    <div class="nav-logo">EduPro Suite</div>
+
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="gpa.html">GPA Calculator</a></li>
+      <li><a href="todo.html">To-Do Manager</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+
+    <div class="nav-actions">
+      <a href="profile.html" class="profile-icon">
+        <img id="navbarProfileImg" src="img/profile.png" alt="Profile">
+      </a>
+      <button id="themeToggleBtn" class="btn">🌙</button>
+      <button id="logoutBtn" class="btn logout-btn">Logout</button>
+      <button id="mobileMenuBtn" class="mobile-menu-btn">☰</button>
+    </div>
+  </div>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu">
+    <a href="index.html" class="active">Home</a>
+    <a href="gpa.html">GPA Calculator</a>
+    <a href="todo.html">To-Do Manager</a>
+    <a href="contact.html">Contact</a>
+  </div>
+</nav>
+
+<!-- Main Container -->
+<main class="dashboard-container">
+    <h1>GPA Calculator</h1>
+
+    <div class="cards-container">
+        <!-- Overall GPA Card -->
+        <div class="dashboard-card clickable-card" onclick="location.href='overallGpa.html'">
+            <h2>Overall GPA Calculator</h2>
+            <p>Calculate your overall GPA by entering grades of all your subjects.</p>
+        </div>
+
+        <!-- Individual Subject GPA Card -->
+        <div class="dashboard-card clickable-card" onclick="location.href='individualGpa.html'">
+            <h2>Individual Subject GPA Calculator</h2>
+            <p>Calculate GPA for a single subject based on marks obtained.</p>
+        </div>
+    </div>
+</main>
+
+<!-- Footer -->
+<footer class="footer">
+    <p>&copy; 2025 EduPro Suite. All rights reserved.</p>
+</footer>
+<script src="js/profileLoad.js" defer></script>
+<script src="js/themeToggle.js" defer></script>
+</body>
+</html>

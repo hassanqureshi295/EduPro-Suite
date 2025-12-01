@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduPro Suite Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/dark.css">
+</head>
+
+<body>
+
+<!-- White Modern Navbar -->
+<nav class="navbar">
+    <div class="nav-container">
+      <div class="nav-logo">EduPro Suite</div>
+  
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="gpa.html">GPA Calculator</a></li>
+        <li><a href="todo.html">To-Do Manager</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+  
+      <div class="nav-actions">
+        <a href="profile.html" class="profile-icon">
+          <img id="navbarProfileImg" src="img/profile.png" alt="Profile">
+        </a>
+        <button id="themeToggleBtn" class="btn">🌙</button>
+        <button id="logoutBtn" class="btn logout-btn">Logout</button>
+        <button id="mobileMenuBtn" class="mobile-menu-btn">☰</button>
+      </div>
+    </div>
+  
+    <!-- Mobile Menu -->
+    <div class="mobile-menu">
+      <a href="index.html" class="active">Home</a>
+      <a href="gpa.html">GPA Calculator</a>
+      <a href="todo.html">To-Do Manager</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </nav>
+  
+  
+
+<!-- Dashboard -->
+<main class="dashboard-container">
+    <h1 id="welcomeText">Welcome, User!</h1>
+
+    <div class="cards-container">
+
+        <div class="dashboard-card">
+            <h2>GPA Calculator</h2>
+            <p>Calculate your GPA for each semester.</p>
+            <a href="gpa.html" class="btn">Go</a>
+        </div>
+
+        <div class="dashboard-card">
+            <h2>To-Do Manager</h2>
+            <p>Manage your daily tasks and stay organized.</p>
+            <a href="todo.html" class="btn">Go</a>
+        </div>
+
+        <div class="dashboard-card">
+            <h2>AI Student Assistant</h2>
+            <p>Ask your education.</p>
+            <a href="chatbot.html" class="btn">Go</a>
+        </div>
+
+    </div>
+</main>
+
+<!-- Chatbot -->
+<div id="chatbot-container">
+    <button id="chatbot-toggle">💬</button>
+
+    <div id="chatbot-window">
+        <div id="chatbot-header">
+            <span>Edu Assistant</span>
+            <button id="chatbot-close">✖</button>
+        </div>
+
+        <div id="chatbot-messages"></div>
+
+        <div id="chatbot-input-container">
+            <input type="text" id="chatbot-input" placeholder="Ask me anything...">
+            <button id="chatbot-send">Send</button>
+        </div>
+    </div>
+</div>
+
+<!-- Scripts -->
+<script src="js/auth.js" defer></script>
+<script src="js/profileLoad.js" defer></script>
+<script src="js/studentChatbot.js" defer></script>
+<script src="js/profileLoad.js" defer></script>
+<script src="js/themeToggle.js" defer></script>
+
+
+
+<!-- Footer -->
+<footer class="footer">
+    <p>&copy; 2025 EduPro Suite. All rights reserved.</p>
+</footer>
+
+</body>
+</html>

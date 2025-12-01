@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Individual GPA Calculator - EduPro Suite</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/dark.css">
+</head>
+<body class="individual-gpa-page">
+
+   
+<!-- White Modern Navbar -->
+<nav class="navbar">
+  <div class="nav-container">
+    <div class="nav-logo">EduPro Suite</div>
+
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="gpa.html">GPA Calculator</a></li>
+      <li><a href="todo.html">To-Do Manager</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+
+    <div class="nav-actions">
+      <a href="profile.html" class="profile-icon">
+        <img id="navbarProfileImg" src="img/profile.png" alt="Profile">
+      </a>
+      <button id="themeToggleBtn" class="btn">🌙</button>
+      <button id="logoutBtn" class="btn logout-btn">Logout</button>
+      <button id="mobileMenuBtn" class="mobile-menu-btn">☰</button>
+    </div>
+  </div>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu">
+    <a href="index.html" class="active">Home</a>
+    <a href="gpa.html">GPA Calculator</a>
+    <a href="todo.html">To-Do Manager</a>
+    <a href="contact.html">Contact</a>
+  </div>
+</nav>
+
+<main class="dashboard-container">
+    <h1>Individual Subject GPA Calculator</h1>
+
+    <div class="gpa-form-card">
+        <form id="individualGpaForm">
+            <div class="course-row">
+                <label for="subject">Select Subject:</label>
+                <select id="subject">
+                    <option value="">Select Subject</option>
+                    <option value="ICT">ICT</option>
+                    <option value="English">English</option>
+                    <option value="Programming Fundamentals">Programming Fundamentals</option>
+                    <option value="Pre-calculus">Pre-calculus</option>
+                    <option value="Civics">Civics</option>
+                    <option value="Islamiyat">Islamiyat</option>
+                    <option value="Sociology">Sociology</option>
+                </select>
+            </div>
+
+            <!-- Marks Section -->
+            <div id="marksContainer">
+                <div class="course-row">
+                    <label>Quizzes (4)</label>
+                    <input type="number" placeholder="Quiz 1" min="0" max="100">
+                    <input type="number" placeholder="Quiz 2" min="0" max="100">
+                    <input type="number" placeholder="Quiz 3" min="0" max="100">
+                    <input type="number" placeholder="Quiz 4" min="0" max="100">
+                </div>
+
+                <div class="course-row">
+                    <label>Assignments (4)</label>
+                    <input type="number" placeholder="Assignment 1" min="0" max="100">
+                    <input type="number" placeholder="Assignment 2" min="0" max="100">
+                    <input type="number" placeholder="Assignment 3" min="0" max="100">
+                    <input type="number" placeholder="Assignment 4" min="0" max="100">
+                </div>
+
+                <div class="course-row">
+                    <label>Mid Term</label>
+                    <input type="number" id="midTerm" placeholder="Mid Term Marks" min="0" max="100">
+                </div>
+
+                <div class="course-row">
+                    <label>Final</label>
+                    <input type="number" id="finalTerm" placeholder="Final Marks" min="0" max="100">
+                </div>
+            </div>
+
+            <!-- Lab marks (added dynamically for ICT & PF) -->
+            <div id="labContainer"></div>
+
+            <button type="submit" class="btn calculate-btn">Calculate GPA</button>
+        </form>
+
+        <div id="individualResult" class="gpa-result"></div>
+    </div>
+</main>
+
+<script src="js/individualGpa.js" defer></script>
+<script src="js/profileLoad.js" defer></script>
+<script src="js/themeToggle.js" defer></script>
+</body>
+</html>

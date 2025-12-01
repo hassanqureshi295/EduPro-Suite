@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern To-Do List</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/dark.css">
+    <script src="js/todo.js" defer></script>
+
+    <style>
+        * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background: white;
+    display: flex;
+    justify-content: center;
+    padding: 50px 20px;
+    min-height: 100vh;
+}
+main{
+    margin-top: 100px;
+}
+    </style>
+</head>
+<body>
+
+    <link rel="stylesheet" href="css/dark.css">
+
+    
+<!-- White Modern Navbar -->
+<nav class="navbar">
+    <div class="nav-container">
+      <div class="nav-logo">EduPro Suite</div>
+  
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="gpa.html">GPA Calculator</a></li>
+        <li><a href="todo.html">To-Do Manager</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+  
+      <div class="nav-actions">
+        <a href="profile.html" class="profile-icon">
+          <img id="navbarProfileImg" src="img/profile.png" alt="Profile">
+        </a>
+        <button id="themeToggleBtn" class="btn">🌙</button>
+        <button id="logoutBtn" class="btn logout-btn">Logout</button>
+        <button id="mobileMenuBtn" class="mobile-menu-btn">☰</button>
+      </div>
+    </div>
+  
+    <!-- Mobile Menu -->
+    <div class="mobile-menu">
+      <a href="index.html" class="active">Home</a>
+      <a href="gpa.html">GPA Calculator</a>
+      <a href="todo.html">To-Do Manager</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </nav>
+
+    <div class="page-wrapper">
+        <header>
+            <h1>ToDo List
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 20h9"/>
+                    <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/>
+                </svg>
+            </h1>
+        </header>
+
+        <main>
+            <div class="todo-container">
+                <div class="input-wrapper">
+                    <input type="text" placeholder="Add your task" id="todo-input">
+                    <button id="add-btn" aria-label="Add Task">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="10" y1="4" x2="10" y2="16"/>
+                            <line x1="4" y1="10" x2="16" y2="10"/>
+                        </svg>
+                    </button>
+                </div>
+                <div class="success-msg" id="success-msg">Todo item Created Successfully.</div>
+                <ul class="todo-list" id="todo-list"></ul>
+            </div>
+        </main>
+    </div>
+</body>
+<script src="js/themeToggle.js" defer></script>
+<script src="js/profileLoad.js" defer></script>
+
+</html>

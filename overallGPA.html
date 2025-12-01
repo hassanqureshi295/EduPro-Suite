@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Overall GPA Calculator - EduPro Suite</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/dark.css">
+</head>
+<body class="overall-gpa-page">
+   
+<!-- White Modern Navbar -->
+<nav class="navbar">
+  <div class="nav-container">
+    <div class="nav-logo">EduPro Suite</div>
+
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="gpa.html">GPA Calculator</a></li>
+      <li><a href="todo.html">To-Do Manager</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+
+    <div class="nav-actions">
+      <a href="profile.html" class="profile-icon">
+        <img id="navbarProfileImg" src="img/profile.png" alt="Profile">
+      </a>
+      <button id="themeToggleBtn" class="btn">🌙</button>
+      <button id="logoutBtn" class="btn logout-btn">Logout</button>
+      <button id="mobileMenuBtn" class="mobile-menu-btn">☰</button>
+    </div>
+  </div>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu">
+    <a href="index.html" class="active">Home</a>
+    <a href="gpa.html">GPA Calculator</a>
+    <a href="todo.html">To-Do Manager</a>
+    <a href="contact.html">Contact</a>
+  </div>
+</nav>
+
+<main class="dashboard-container">
+    <h1>Overall GPA Calculator</h1>
+
+    <div class="gpa-form-card">
+        <form id="overallGpaForm">
+            <div id="coursesContainer">
+                <!-- Courses will be dynamically added here -->
+            </div>
+
+            <button type="button" class="btn add-course-btn">+ Add Course</button>
+            <button type="submit" class="btn calculate-btn">Calculate Overall GPA</button>
+        </form>
+
+        <div id="result" class="gpa-result"></div>
+    </div>
+</main>
+
+<script src="js/overallGpa.js" defer></script>
+<script src="js/profileLoad.js" defer></script>
+<script src="js/themeToggle.js" defer></script>
+</body>
+</html>

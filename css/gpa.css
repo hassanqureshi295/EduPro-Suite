@@ -1,0 +1,223 @@
+
+/* gpa.html */
+
+/* GPA Form Card */
+.gpa-form-card {
+    background: #fff;
+    padding: 40px;
+    border-radius: 15px;
+    max-width: 700px;
+    margin: 50px auto;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.gpa-form-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+}
+
+.course-row {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr auto;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.course-row select,
+.course-row input {
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 1rem;
+}
+
+.remove-course-btn {
+    background: #000;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    padding: 10px;
+    transition: all 0.3s ease;
+}
+
+.remove-course-btn:hover {
+    background: #333;
+    transform: scale(1.05);
+}
+
+.add-course-btn,
+.calculate-btn {
+    width: 100%;
+    margin-top: 15px;
+    font-weight: 600;
+}
+
+.gpa-result {
+    margin-top: 20px;
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: #111;
+}
+
+
+/* =================== GPA Pages =================== */
+
+/* GPA Form Card */
+
+
+.gpa-form-card h2 {
+    margin-bottom: 25px;
+    font-size: 1.8rem;
+    color: #111;
+}
+
+
+/* Remove Course Button */
+.remove-course-btn {
+    background: #000;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    padding: 10px;
+    transition: all 0.3s ease;
+}
+
+.remove-course-btn:hover {
+    background: #333;
+    transform: scale(1.05);
+}
+
+/* Add & Calculate Buttons */
+.add-course-btn,
+.calculate-btn {
+    width: 100%;
+    margin-top: 15px;
+    font-weight: 600;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    background: #000;
+    color: #fff;
+    transition: all 0.3s ease;
+}
+
+.add-course-btn:hover,
+.calculate-btn:hover {
+    background: #333;
+    transform: translateY(-2px);
+}
+
+
+/* Labels */
+label {
+    display: block;
+    margin-top: 10px;
+    margin-bottom: 5px;
+    font-weight: 600;
+}
+.individual-gpa-page .dashboard-container {
+    max-width: 800px;
+    margin: 120px auto 60px;
+    padding: 20px;
+    text-align: center;
+}
+
+.individual-gpa-page .gpa-form-card {
+    background: #fff;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.individual-gpa-page .gpa-form-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+}
+
+.individual-gpa-page .course-row {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+    gap: 15px;
+    margin-bottom: 15px;
+    align-items: center;
+}
+
+.individual-gpa-page .course-row label {
+    grid-column: 1 / -1;
+    text-align: left;
+    font-weight: 600;
+}
+
+.individual-gpa-page .course-row input,
+.individual-gpa-page .course-row select {
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 1rem;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+
+.individual-gpa-page .calculate-btn {
+    width: 100%;
+    padding: 14px;
+    font-weight: 600;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    background: #000;
+    color: #fff;
+    transition: all 0.3s ease;
+}
+
+.individual-gpa-page .calculate-btn:hover {
+    background: #333;
+    transform: translateY(-2px);
+}
+
+.individual-gpa-page .gpa-result {
+    margin-top: 20px;
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: #111;
+    text-align: center;
+}
+
+@media screen and (max-width: 768px) {
+    .individual-gpa-page .course-row {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* overallGPA.html updates */
+.course-row {
+    display: grid;
+    grid-template-columns: 2fr repeat(2, 1fr) 80px; /* reserve fixed width for remove button */
+    gap: 5px;
+    margin-bottom: 15px;
+    align-items: center; /* vertically center inputs & button */
+}
+
+.remove-course-btn {
+    width: 100%; /* fill the column */
+    padding: 10px;
+    background: #000;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.remove-course-btn:hover {
+    background: #333;
+    transform: scale(1.05);
+}
+

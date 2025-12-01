@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile - EduPro Suite</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/dark.css">
+</head>
+<body>
+   
+<!-- White Modern Navbar -->
+<nav class="navbar">
+    <div class="nav-container">
+      <div class="nav-logo">EduPro Suite</div>
+  
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="gpa.html">GPA Calculator</a></li>
+        <li><a href="todo.html">To-Do Manager</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+  
+      <div class="nav-actions">
+        <a href="profile.html" class="profile-icon">
+          <img src="img/profile.png" alt="Profile">
+        </a>
+        <button id="themeToggleBtn" class="btn">🌙</button>
+        <button id="logoutBtn" class="btn logout-btn">Logout</button>
+        <button id="mobileMenuBtn" class="mobile-menu-btn">☰</button>
+      </div>
+    </div>
+  
+    <!-- Mobile Menu -->
+    <div class="mobile-menu">
+      <a href="index.html" class="active">Home</a>
+      <a href="gpa.html">GPA Calculator</a>
+      <a href="todo.html">To-Do Manager</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </nav>
+
+<!-- Profile Container -->
+<main class="profile-container">
+    <h1>My Profile</h1>
+    
+    <div class="profile-card">
+        <div class="profile-pic-section">
+            <img id="profileImg" src="img/profile.png" alt="Profile Picture" class="profile-img">
+            <input type="file" id="profileUpload" accept="image/*">
+        </div>
+
+        <form id="profileForm">
+            <div class="form-group">
+                <label for="profileName">Full Name:</label>
+                <input type="text" id="profileName" placeholder="Enter your name">
+            </div>
+
+            <div class="form-group">
+                <label for="profileEmail">Email:</label>
+                <input type="email" id="profileEmail" placeholder="Enter your email" disabled>
+            </div>
+
+            <div class="form-group">
+                <label for="profileUniversity">University:</label>
+                <input type="text" id="profileUniversity" placeholder="Enter your university">
+            </div>
+
+            <div class="form-group">
+                <label for="profileDepartment">Department:</label>
+                <input type="text" id="profileDepartment" placeholder="Enter your department">
+            </div>
+
+            <div class="form-group">
+                <label for="profileSemester">Semester:</label>
+                <input type="number" id="profileSemester" min="1" max="12" placeholder="Enter your semester">
+            </div>
+
+            <button type="button" id="saveProfileBtn" class="btn">Save Profile</button>
+        </form>
+    </div>
+</main>
+
+<script src="js/auth.js" defer></script>
+<script src="js/profileLoad.js" defer></script>
+<script src="js/profile.js" defer></script>
+<script src="js/themeToggle.js" defer></script>
+</body>
+</html>

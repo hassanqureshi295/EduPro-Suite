@@ -1,0 +1,153 @@
+
+/* todo.html */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap');
+
+
+
+.page-wrapper {
+    max-width: 500px;
+    width: 100%;
+}
+
+header h1 {
+    text-align: center;
+    font-weight: 600;
+    font-size: 2rem;
+    color: #00796b;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+.todo-container {
+    background: #ffffff;
+    padding: 25px 20px;
+    border-radius: 25px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.08);
+}
+
+.input-wrapper {
+    display: flex;
+    background: #f0f0f0;
+    border-radius: 50px;
+    padding: 12px 15px;
+    align-items: center;
+    margin-bottom: 20px;
+    box-shadow: inset 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.input-wrapper input {
+    flex: 1;
+    border: none;
+    outline: none;
+    font-size: 1rem;
+    border-radius: 50px;
+    background: transparent;
+    padding-left: 15px;
+}
+
+.input-wrapper button {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    background: #00796b;
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: transform 0.2s, background 0.2s;
+}
+
+.input-wrapper button:hover {
+    transform: scale(1.1);
+    background: #004d40;
+}
+
+.success-msg {
+    text-align: center;
+    color: #388e3c;
+    font-weight: 600;
+    opacity: 0;
+    transition: opacity 0.3s;
+    margin-bottom: 15px;
+}
+
+.todo-list {
+    list-style: none;
+    padding: 0;
+}
+
+.todo-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #f9f9f9;
+    border-radius: 15px;
+    padding: 12px 15px;
+    margin-bottom: 12px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.05);
+    transition: all 0.3s;
+}
+
+.todo-item:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+.todo-item span {
+    flex: 1;
+    cursor: pointer;
+    word-break: break-word;
+    font-weight: 500;
+    transition: all 0.3s;
+}
+
+.todo-item.completed span {
+    text-decoration: line-through;
+    opacity: 0.6;
+    color: #757575;
+}
+
+.todo-icons {
+    display: flex;
+    gap: 10px;
+}
+
+.todo-icons button {
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 5px;
+    transition: transform 0.2s, color 0.2s;
+}
+
+.todo-icons button:hover {
+    transform: scale(1.2);
+}
+
+.todo-icons button svg {
+    stroke: black;
+    width: 18px;
+    height: 18px;
+}
+
+.todo-edit-input {
+    width: 100%;
+    font-size: 1rem;
+    padding: 6px 10px;
+    border-radius: 12px;
+    border: 1px solid #ccc;
+}
+
+@media screen and (max-width: 480px) {
+    .page-wrapper {
+        padding: 0 10px;
+    }
+}

@@ -1,0 +1,125 @@
+
+/* ======================== Register / Login Container ======================== */
+.register-container {
+    display: flex;
+    min-height: 100vh;
+    padding-top: 90px; /* navbar height */
+}
+
+.register-left {
+    flex: 1;
+    background: linear-gradient(135deg, #000, #222);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 60px;
+    color: #fff;
+}
+
+.register-left h1 {
+    font-size: 2.5rem;
+    font-weight: 800;
+    margin-bottom: 20px;
+    animation: fadeInLeft 1s ease forwards;
+}
+
+.register-left p {
+    font-size: 1.1rem;
+    line-height: 1.5;
+    color: #ddd;
+    animation: fadeInLeft 1.2s ease forwards;
+}
+
+/* Right side */
+.register-right {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 60px;
+}
+
+.register-card {
+    background: #fff;
+    padding: 50px 40px;
+    border-radius: 15px;
+    width: 100%;
+    max-width: 400px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+    text-align: center;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.register-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 25px 60px rgba(0,0,0,0.25);
+}
+
+/* Form */
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+input {
+    padding: 14px 15px;
+    margin: 12px 0;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    outline: none;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+}
+
+input:focus {
+    border: 2px solid #000;
+    box-shadow: 0 0 8px rgba(0,0,0,0.2);
+}
+
+/* Buttons */
+.btn {
+    padding: 14px;
+    margin-top: 15px;
+    background: #000;
+    color: #fff;
+    font-weight: 700;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    background: #333;
+    transform: translateY(-3px);
+}
+
+/* Login link */
+.login-link {
+    margin-top: 15px;
+    font-size: 0.9rem;
+}
+
+.login-link a {
+    color: #000;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.login-link a:hover {
+    text-decoration: underline;
+}
+
+/* Responsive */
+@media screen and (max-width: 900px) {
+    .register-container {
+        flex-direction: column;
+    }
+    .register-left, .register-right {
+        padding: 30px;
+        text-align: center;
+    }
+    .register-left h1 {
+        font-size: 2rem;
+    }
+}

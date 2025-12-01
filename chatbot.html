@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EduPro AI Chatbot</title>
+<link rel="stylesheet" href="css/chatbot-modern.css">
+<style>
+/* ===== MODAL STYLES ===== */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0; top: 0;
+    width: 100%; height: 100%;
+    background: rgba(0,0,0,0.6);
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-content {
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    width: 90%;
+    max-width: 400px;
+    position: relative;
+}
+
+.modal .close {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    font-size: 24px;
+    cursor: pointer;
+}
+</style>
+</head>
+<body>
+
+<!-- Sidebar -->
+<aside class="sidebar">
+  <div class="logo">EduPro AI</div>
+  <nav class="menu">
+    <a href="#" class="menu-item active">Home</a>
+    <a href="#" class="menu-item" id="chatHistoryBtn">Chat History</a>
+    <a href="#" class="menu-item" id="settingsBtn">Settings</a>
+    <button id="themeToggleBtn" class="btn-toggle">🌙</button>
+  </nav>
+</aside>
+
+<!-- Main Chat Area -->
+<main class="chat-main">
+  <header class="chat-header">
+    <h2>AI Student Assistant</h2>
+    <p>Ask me anything about GPA, tasks, or schedule.</p>
+  </header>
+
+  <div id="chat-messages" class="chat-messages">
+    <!-- Dynamic messages appear here -->
+  </div>
+
+  <div class="chat-input-container">
+    <input type="text" id="chat-input" placeholder="Type a message...">
+    <button id="sendBtn">Send</button>
+  </div>
+</main>
+
+<!-- Chat History Modal -->
+<div id="chatHistoryModal" class="modal">
+  <div class="modal-content">
+    <span class="close" data-modal="chatHistoryModal">&times;</span>
+    <h2>Chat History</h2>
+    <p>Your previous chats will appear here...</p>
+  </div>
+</div>
+
+<!-- Settings Modal -->
+<div id="settingsModal" class="modal">
+  <div class="modal-content">
+    <span class="close" data-modal="settingsModal">&times;</span>
+    <h2>Settings</h2>
+    <p>Adjust your preferences here...</p>
+  </div>
+</div>
+
+<script src="js/chatbot.js" defer></script>
+</body>
+</html>
